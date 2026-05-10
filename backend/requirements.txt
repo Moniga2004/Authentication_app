@@ -1,0 +1,10 @@
+fastapi[all]
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+alembic
+resend
+python-dotenv
+pydantic[email]
+pydantic-settings
